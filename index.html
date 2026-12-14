@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Informasi destinasi wisata Banten: lokasi, harga tiket, fasilitas, dan rencana kunjungan.">
+  <title>Jelajah Banten - Informasi Wisata Daerah</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="#beranda"><span class="logo-mark">JB</span>Jelajah Banten</a>
+      <button id="menuBtn" aria-label="Buka menu" aria-expanded="false">Menu</button>
+      <nav id="nav" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#destinasi">Destinasi</a>
+        <a href="#rencana">Rencana Kunjungan</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero">
+      <div class="wrap">
+        <div class="hero-copy">
+          <span class="eyebrow">Jelajahi keindahan Banten</span>
+          <h1>Dari debur ombak hingga jejak sejarah.</h1>
+          <p>Temukan tempat istimewa, cari tahu informasi kunjungan, dan susun perjalananmu sendiri.</p>
+          <a class="btn" href="#destinasi">Jelajahi destinasi <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <div class="hero-note"><span class="hero-dot"></span> Cerita indah dimulai dari sini</div>
+      </div>
+    </section>
+
+    <section id="destinasi" class="wrap destinations">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Temukan tempat favoritmu</span>
+          <h2>Destinasi pilihan</h2>
+        </div>
+        <p>Pantai, alam, budaya, dan sejarah Banten menunggumu untuk dijelajahi.</p>
+      </div>
+      <div class="tools">
+        <label class="sr" for="cari">Cari destinasi</label>
+        <div class="search-box">
+          <span aria-hidden="true"></span>
+          <input id="cari" type="search" placeholder="Cari nama atau lokasi...">
+        </div>
+        <label class="sr" for="kategori">Kategori</label>
+        <select id="kategori">
+          <option value="">Semua kategori</option>
+        </select>
+        <button id="muatUlang" class="btn btn-light" type="button">Muat ulang</button>
+      </div>
+      <p id="status" role="status" aria-live="polite"></p>
+      <div id="grid" class="grid"></div>
+
+      <article id="detail" class="detail" hidden>
+        <img id="dImg" class="detail-image" src="" alt="">
+        <div class="detail-content">
+          <button id="tutup" class="btn ghost" type="button">Tutup detail</button>
+          <h3 id="dNama"></h3>
+          <p id="dInfo"></p>
+          <p id="dDesk"></p>
+          <h4>Fasilitas</h4>
+          <ul id="dFas"></ul>
+          <button id="dPilih" class="btn" type="button">Rencanakan kunjungan</button>
+        </div>
+      </article>
+    </section>
+
+    <section id="rencana" class="wrap planning">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Siapkan perjalananmu</span>
+          <h2>Rencana kunjungan</h2>
+        </div>
+        <p>Isi detail perjalanan untuk melihat estimasi tiket dan menyimpan rencanamu.</p>
+      </div>
+      <form id="formKunjungan" novalidate>
+        <div class="field"><label for="nama">Nama lengkap <b>*</b></label>
+          <input id="nama" type="text" placeholder="Contoh: Siti Aminah"><small class="err" id="eNama"></small>
+        </div>
+        <div class="field"><label for="email">Email <b>*</b></label>
+          <input id="email" type="email" placeholder="nama@email.com"><small class="err" id="eEmail"></small>
+        </div>
+        <div class="field"><label for="telp">Nomor telepon <b>*</b></label>
+          <input id="telp" type="tel" placeholder="08123456789"><small class="err" id="eTelp"></small>
+        </div>
+        <div class="field"><label for="tujuan">Destinasi <b>*</b></label>
+          <select id="tujuan">
+            <option value="">Pilih destinasi</option>
+          </select><small class="err" id="eTujuan"></small>
+        </div>
+        <div class="field"><label for="tanggal">Tanggal kunjungan <b>*</b></label>
+          <input id="tanggal" type="date"><small class="err" id="eTanggal"></small>
+        </div>
+        <div class="field"><label for="jumlah">Jumlah pengunjung <b>*</b></label>
+          <input id="jumlah" type="number" min="1" max="50" value="1"><small class="err" id="eJumlah"></small>
+        </div>
+        <div class="field full"><label for="catatan">Catatan (opsional)</label>
+          <textarea id="catatan" rows="2" maxlength="150"></textarea>
+          <small id="hitung">0/150 karakter</small>
+        </div>
+        <p class="full" id="estimasi">Estimasi tiket: pilih destinasi dulu.</p>
+        <button class="btn full" type="submit">Simpan rencana</button>
+      </form>
+
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Nama</th>
+              <th>Destinasi</th>
+              <th>Tanggal</th>
+              <th>Orang</th>
+              <th>Total tiket</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="isiTabel"></tbody>
+        </table>
+      </div>
+      <p id="ringkasan"></p>
+    </section>
+  </main>
+
+  <footer id="kontak">
+    <div class="wrap">
+      <p><strong>Jelajah Banten</strong> - Dinas Pariwisata (simulasi)<br>
+        Jl. Raya Serang-Jakarta, Serang, Banten | 0821 2422 5399 | info@jelajahbanten.example</p>
+      <p>Harga tiket dan jam buka bersifat contoh dan dapat berubah.</p>
+      <details class="credits">
+        <summary>Kredit foto</summary>
+        <ul>
+          <li>Pantai Anyer: <a href="https://commons.wikimedia.org/wiki/File:Pantai_Anyer_Banten_Indonesia.jpg">Teuku Adamsyah Muhammad Pasha</a> - <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Pantai Carita: <a href="https://commons.wikimedia.org/wiki/File:Pantai_carita.jpeg">Wikimedia Commons</a> - <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li>Tanjung Lesung: <a href="https://commons.wikimedia.org/wiki/File:Tanjung_Lesung_Hotel.jpg">Bukhoriiksan</a> - <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Pantai Sawarna: <a href="https://commons.wikimedia.org/wiki/File:Pantai_Sawarna,_Banten.jpg">Rasyid Ibnu Prasetyo</a> - <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Banten Lama: <a href="https://commons.wikimedia.org/wiki/File:Banten_Masjid_Agung_Banten.jpg">Finance Ministry of the Republic of Indonesia</a> - domain publik</li>
+          <li>Kampung Baduy: <a href="https://commons.wikimedia.org/wiki/File:Tiga_Leuit_di_Kampung_Gajeboh_Baduy_06092026.jpg">Affandy Murad</a> - <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li>Ujung Kulon: <a href="https://commons.wikimedia.org/wiki/File:Ujung_Kulon_National_Park,_2014.jpg">Achmad Soerio Hutomo</a> - <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+          <li>Pulau Umang: <a href="https://commons.wikimedia.org/wiki/File:SUNSET_DI_UMANG.jpg">Asep Dana Setiawan</a> - <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Curug Leuwi Bumi: foto ilustrasi air terjun dari <a href="https://unsplash.com/">Unsplash</a> (<a href="https://unsplash.com/license">lisensi Unsplash</a>).</li>
+        </ul>
+      </details>
+    </div>
+  </footer>
+
+  <div id="notif" role="alert" hidden></div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>

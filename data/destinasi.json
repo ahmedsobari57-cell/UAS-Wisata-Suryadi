@@ -1,0 +1,145 @@
+[
+    {
+        "id": 1,
+        "nama": "Pantai Anyer",
+        "kategori": "Pantai",
+        "lokasi": "Anyer, Kab. Serang",
+        "harga": 15000,
+        "jam": "24 jam",
+        "fasilitas": [
+            "Penginapan",
+            "Warung makan",
+            "Toilet",
+            "Parkir"
+        ],
+        "deskripsi": "Pantai sepanjang pesisir barat Banten dengan deretan hotel dan pasir yang landai. Cocok untuk berenang dan menikmati matahari terbenam.",
+        "gambar": "img/pantai-anyer.jpg"
+    },
+    {
+        "id": 2,
+        "nama": "Pantai Carita",
+        "kategori": "Pantai",
+        "lokasi": "Carita, Kab. Pandeglang",
+        "harga": 20000,
+        "jam": "06.00 - 18.00",
+        "fasilitas": [
+            "Banana boat",
+            "Penyewaan perahu",
+            "Musholla",
+            "Parkir"
+        ],
+        "deskripsi": "Pantai berombak tenang dengan latar Gunung Krakatau di kejauhan. Tersedia wahana air untuk keluarga.",
+        "gambar": "img/pantai-carita.jpg"
+    },
+    {
+        "id": 3,
+        "nama": "Tanjung Lesung",
+        "kategori": "Pantai",
+        "lokasi": "Panimbang, Kab. Pandeglang",
+        "harga": 50000,
+        "jam": "07.00 - 18.00",
+        "fasilitas": [
+            "Resort",
+            "Snorkeling",
+            "Restoran",
+            "Kolam renang"
+        ],
+        "deskripsi": "Kawasan wisata bahari dengan air jernih, cocok untuk snorkeling, kayak, dan olahraga air lainnya.",
+        "gambar": "img/tanjung-lesung.jpg"
+    },
+    {
+        "id": 4,
+        "nama": "Pantai Sawarna",
+        "kategori": "Pantai",
+        "lokasi": "Bayah, Kab. Lebak",
+        "harga": 10000,
+        "jam": "24 jam",
+        "fasilitas": [
+            "Homestay",
+            "Warung",
+            "Toilet",
+            "Pemandu"
+        ],
+        "deskripsi": "Pantai dengan karang besar, Goa Lalay, dan Tanah Lot ala Banten. Favorit para pencinta alam.",
+        "gambar": "img/pantai-sawarna.jpg"
+    },
+    {
+        "id": 5,
+        "nama": "Kawasan Banten Lama",
+        "kategori": "Sejarah",
+        "lokasi": "Kasemen, Kota Serang",
+        "harga": 5000,
+        "jam": "08.00 - 17.00",
+        "fasilitas": [
+            "Pemandu",
+            "Museum",
+            "Musholla",
+            "Parkir"
+        ],
+        "deskripsi": "Situs peninggalan Kesultanan Banten: Masjid Agung Banten, Keraton Surosowan, dan Benteng Speelwijk.",
+        "gambar": "img/banten-lama.jpg"
+    },
+    {
+        "id": 6,
+        "nama": "Kampung Baduy Luar",
+        "kategori": "Budaya",
+        "lokasi": "Leuwidamar, Kab. Lebak",
+        "harga": 0,
+        "jam": "08.00 - 17.00",
+        "fasilitas": [
+            "Pemandu lokal",
+            "Homestay warga",
+            "Kerajinan tenun"
+        ],
+        "deskripsi": "Perkampungan masyarakat adat Baduy yang menjaga tradisi leluhur. Pengunjung wajib menghormati aturan adat setempat.",
+        "gambar": "img/kampung-baduy.jpg"
+    },
+    {
+        "id": 7,
+        "nama": "Taman Nasional Ujung Kulon",
+        "kategori": "Alam",
+        "lokasi": "Kab. Pandeglang",
+        "harga": 150000,
+        "jam": "Sesuai izin masuk",
+        "fasilitas": [
+            "Pemandu resmi",
+            "Perahu",
+            "Pos jaga",
+            "Area camping"
+        ],
+        "deskripsi": "Habitat badak Jawa dan situs warisan dunia UNESCO. Perlu izin masuk (SIMAKSI) sebelum berkunjung.",
+        "gambar": "img/ujung-kulon.jpg"
+    },
+    {
+        "id": 8,
+        "nama": "Pulau Umang",
+        "kategori": "Alam",
+        "lokasi": "Sumur, Kab. Pandeglang",
+        "harga": 75000,
+        "jam": "08.00 - 17.00",
+        "fasilitas": [
+            "Resort",
+            "Perahu",
+            "Restoran",
+            "Kayak"
+        ],
+        "deskripsi": "Pulau kecil dengan laguna jernih dan pasir putih, bisa dicapai dengan perahu dari Tanjung Lesung.",
+        "gambar": "img/pulau-umang.jpg"
+    },
+    {
+        "id": 9,
+        "nama": "Curug Leuwi Bumi",
+        "kategori": "Alam",
+        "lokasi": "Desa Cikumbueun, Mandalawangi, Kab. Pandeglang",
+        "harga": 15000,
+        "jam": "08.00 - 17.00",
+        "fasilitas": [
+            "Area parkir",
+            "Warung",
+            "Toilet",
+            "Area berkemah"
+        ],
+        "deskripsi": "Wisata alam berupa curug dan aliran sungai yang dikelilingi suasana hijau. Cocok untuk menikmati alam dan bermain air dengan tetap berhati-hati.",
+        "gambar": "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1200&q=85"
+    }
+]
