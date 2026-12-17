@@ -1,7 +1,8 @@
 # Jelajah Banten - Website Informasi Wisata Daerah
 
 ## Identitas
-- **Nama / NIM:** (isi nama dan NIM)
+- **Nama** SURYADI
+- **NIM** 241091700058
 - **Nomor absensi:** 25
 - **Tema:** Website Informasi Wisata Daerah
 - **Mata kuliah:** Pemrograman Web 1 - UAS Paket G, Universitas Pamulang Kampus Serang
@@ -49,12 +50,10 @@ Foto disimpan di folder `img/`, sedangkan nama file fotonya diatur dalam `data/d
 
 Jika mengganti foto dengan gambar berlisensi, cantumkan kredit dan lisensinya pada bagian **Kredit foto** di footer `index.html`.
 
-## Kredit Foto
-Foto-foto destinasi disimpan di folder proyek, kecuali foto ilustrasi Curug Leuwi Bumi yang memakai URL Unsplash. Sumber, nama kontributor, dan lisensi tiap foto tercantum pada bagian **Kredit foto** di footer situs.
+
 
 ## Tautan
 - Website: (isi tautan GitHub Pages)
 - Video tutorial: (isi tautan video)
 
-## Screenshot
-(tambahkan screenshot desktop dan mobile di folder `img/`, lalu tampilkan di sini)
+
