@@ -3,9 +3,14 @@
 ## Identitas
 - **Nama** SURYADI
 - **NIM** 241091700058
+- **KELAS** 05SISE001
 - **Nomor absensi:** 25
 - **Tema:** Website Informasi Wisata Daerah
-- **Mata kuliah:** Pemrograman Web 1 - UAS Paket G, Universitas Pamulang Kampus Serang
+- **Mata kuliah:** Pemrograman Web 1 - UAS, Universitas Pamulang Kampus Serang
+
+  ## Tautan
+- GITHUB: https://ahmedsobari57-cell.github.io/UAS-Wisata-Suryadi/
+- YOUTUBE: 
 
 ## Deskripsi dan Tujuan
 Website yang menampilkan destinasi wisata di Banten (lokasi, harga tiket, jam buka, fasilitas) dan memungkinkan pengunjung menyimpan rencana kunjungan sebagai simulasi.
@@ -48,12 +53,9 @@ Foto disimpan di folder `img/`, sedangkan nama file fotonya diatur dalam `data/d
 3. Ubah nilai `gambar` pada destinasi yang ingin diganti, misalnya `"gambar": "img/foto-pantai-baru.jpg"`. Bisa juga memakai URL gambar.
 4. Simpan file dan muat ulang halaman. Untuk foto lokal, gunakan jalur relatif seperti contoh.
 
-Jika mengganti foto dengan gambar berlisensi, cantumkan kredit dan lisensinya pada bagian **Kredit foto** di footer `index.html`.
 
 
 
-## Tautan
-- Website: (isi tautan GitHub Pages)
-- Video tutorial: (isi tautan video)
+
 
 
